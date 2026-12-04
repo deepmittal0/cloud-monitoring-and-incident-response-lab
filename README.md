@@ -1,5 +1,7 @@
 # Cloud Monitoring and Incident Response Lab
 
+![Which service needs attention? Divide errors by requests and compare the error rate across services. service: checkout   ·   error pct: 8.0](assets/project-illustration.jpg)
+
 **Portfolio project #33**  
 **Target roles:** Cloud & Technical Support  
 **Suggested stack:** Linux, Python, Prometheus
