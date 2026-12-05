@@ -1,0 +1,24 @@
+{
+  "metrics": {
+    "Services sampled": 3,
+    "Investigations": 1,
+    "No traffic": 1
+  },
+  "rows": [
+    {
+      "service": "catalog",
+      "error_pct": 0.2,
+      "decision": "healthy"
+    },
+    {
+      "service": "checkout",
+      "error_pct": 8.0,
+      "decision": "investigate"
+    },
+    {
+      "service": "worker",
+      "error_pct": null,
+      "decision": "no traffic"
+    }
+  ]
+}

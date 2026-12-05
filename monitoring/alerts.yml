@@ -1,0 +1,8 @@
+groups:
+  - name: service-error-rate
+    rules:
+      - alert: ErrorRateAboveBudget
+        expr: sum by (service) (rate(http_requests_total{status=~"5.."}[5m])) / sum by (service) (rate(http_requests_total[5m])) > 0.02
+        for: 5m
+        annotations:
+          summary: "Error rate exceeds the 2% sample budget"

@@ -1,0 +1,4 @@
+service,errors,requests,budget_pct
+checkout,8,100,2
+catalog,1,500,2
+worker,0,0,2
